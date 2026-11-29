@@ -260,3 +260,11 @@
 | bankruptcy | 파산 | (제42편) |
 | post offices and post roads | 우체국과 우편 도로 | (제42편) |
 | Indian tribes | 인디언 부족 | 당시 표현 그대로. (제42편) |
+| bills of credit / paper money | 지폐 | 주가 금·은의 뒷받침 없이 찍은 종이돈. (제44편) |
+| legal tender | 법정 화폐 | 빚을 갚는 수단으로 법이 인정하는 돈. (제44편) |
+| bill of attainder / ex post facto law | 박탈형을 내리는 법 / 소급 처벌법 | (제44편) |
+| obligation of contracts | 계약상 의무 | (제44편) |
+| inspection laws / duty on tonnage | 검사법 / 톤세 | (제44편) |
+| necessary and proper | 필요하고 적절한 | 헌법 제1조 8항의 표현. (제44편) |
+| supreme law of the land | 나라의 최고법 | (제44편) |
+| construction / implication | 해석 / 추론 | 명시되지 않은 권한을 글의 뜻에서 이끌어 냄. (제44편) |
