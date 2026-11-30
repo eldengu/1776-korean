@@ -268,3 +268,9 @@
 | necessary and proper | 필요하고 적절한 | 헌법 제1조 8항의 표현. (제44편) |
 | supreme law of the land | 나라의 최고법 | (제44편) |
 | construction / implication | 해석 / 추론 | 명시되지 않은 권한을 글의 뜻에서 이끌어 냄. (제44편) |
+| Achaean league / Lycian Confederacy | 아카이아 동맹 / 리키아 연합 | 고대 그리스·소아시아의 연합 사례. (제45편) |
+| feudal system / feudatory barons | 봉건제 / 봉건 영주 | (제45편) |
+| active sovereignty | 실질 주권 | 이름만이 아닌 실제로 행사하는 주권. (제45편) |
+| internal taxes / external taxes | 내부 세금 / 외부 세금 | (제45편) |
+| original powers / new powers (of the Union) | 본래 권한 / 새 권한 | (제45편) |
+| quotas (of the States) | (각 주에 매긴) 몫 | (제45편) |
