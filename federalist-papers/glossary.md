@@ -274,3 +274,6 @@
 | internal taxes / external taxes | 내부 세금 / 외부 세금 | (제45편) |
 | original powers / new powers (of the Union) | 본래 권한 / 새 권한 | (제45편) |
 | quotas (of the States) | (각 주에 매긴) 몫 | (제45편) |
+| agents and trustees of the people | 국민의 대리인이자 수탁자 | 연방·주 정부의 성격. (제46편) |
+| standing army / militia | 상비군 / 민병대 | (제46편) |
+| independent fund of paper emissions | 독립적인 지폐 발행 기금 | 독립전쟁 중 대륙회의의 지폐. (제46편) |
