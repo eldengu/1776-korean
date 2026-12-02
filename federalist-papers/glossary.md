@@ -277,3 +277,7 @@
 | agents and trustees of the people | 국민의 대리인이자 수탁자 | 연방·주 정부의 성격. (제46편) |
 | standing army / militia | 상비군 / 민병대 | (제46편) |
 | independent fund of paper emissions | 독립적인 지폐 발행 기금 | 독립전쟁 중 대륙회의의 지폐. (제46편) |
+| departments (of government) | 부서 | 입법·행정·사법의 세 권력 기관. (제47편) |
+| separate and distinct | 분리되어 구별되는 | 권력분립의 격언. (제47편) |
+| casting vote / ex-officio | 결정표 / 당연직 | (제47편) |
+| justices of the peace | 치안판사 | (제47편) |

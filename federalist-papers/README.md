@@ -56,5 +56,6 @@
 | [제44편](44.md) | 주들의 권한에 거는 제한과 나머지 권한을 움직이게 하는 조항들을 살핌 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 | [제45편](45.md) | 연방의 권한이 주 정부를 위협한다는 주장을 살핌 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 | [제46편](46.md) | 주 정부와 연방 정부의 영향력을 견줌 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
+| [제47편](47.md) | 새 정부의 구체적인 구조와 권력의 배분 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 
 하루에 한 편씩 새 번역을 더해 갑니다.
