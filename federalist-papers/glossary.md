@@ -281,3 +281,6 @@
 | separate and distinct | 분리되어 구별되는 | 권력분립의 격언. (제47편) |
 | casting vote / ex-officio | 결정표 / 당연직 | (제47편) |
 | justices of the peace | 치안판사 | (제47편) |
+| parchment barriers | 양피지 장벽 | 경계를 문서에 적어 두기만 한 장벽. (제48편) |
+| Council of Censors | 검열위원회 | 펜실베이니아의 헌법 감시 기구. (제48편) |
+| elective despotism | 선거로 뽑은 독재 | 제퍼슨의 표현. (제48편) |
