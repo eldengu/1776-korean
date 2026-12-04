@@ -284,3 +284,6 @@
 | parchment barriers | 양피지 장벽 | 경계를 문서에 적어 두기만 한 장벽. (제48편) |
 | Council of Censors | 검열위원회 | 펜실베이니아의 헌법 감시 기구. (제48편) |
 | elective despotism | 선거로 뽑은 독재 | 제퍼슨의 표현. (제48편) |
+| convention (to alter/correct the constitution) | 헌법회의 | 헌법 개정·위반 교정을 위해 소집하는 회의. 제헌회의와 같은 종류. (제49편) |
+| palladium | 보루 | 나라를 지키는 마지막 수호물. (제49편) |
+| recur / appeal to the people | 국민에게 되돌아가다 / 국민에게 호소하다 | (제49편) |
