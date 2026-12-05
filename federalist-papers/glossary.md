@@ -287,3 +287,7 @@
 | convention (to alter/correct the constitution) | 헌법회의 | 헌법 개정·위반 교정을 위해 소집하는 회의. 제헌회의와 같은 종류. (제49편) |
 | palladium | 보루 | 나라를 지키는 마지막 수호물. (제49편) |
 | recur / appeal to the people | 국민에게 되돌아가다 / 국민에게 호소하다 | (제49편) |
+| periodical / occasional appeals to the people | 정기적인 호소 / 필요할 때마다 하는 호소 | 국민에게 호소하는 두 방식. (제50편) |
+| censorial revision | 검열 기구의 재검토 | 검열위원회가 하는 헌법 심사. (제50편) |
+| vice-president of the State | 부행정수반 | 펜실베이니아 행정 평의회의 부의장. (제50편) |
+| septennial | 7년마다 돌아오는 | (제50편) |

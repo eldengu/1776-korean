@@ -59,5 +59,6 @@
 | [제47편](47.md) | 새 정부의 구체적인 구조와 권력의 배분 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 | [제48편](48.md) | 세 부서는 서로 헌법상의 통제를 할 수 없을 만큼 떨어져 있어서는 안 된다 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 | [제49편](49.md) | 헌법회의에 국민의 판단을 구해 한 부서의 침범을 막는 방법 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
+| [제50편](50.md) | 정기적으로 국민에게 호소하는 방법을 따져 보며 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 
 하루에 한 편씩 새 번역을 더해 갑니다.
