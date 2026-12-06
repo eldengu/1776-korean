@@ -291,3 +291,9 @@
 | censorial revision | 검열 기구의 재검토 | 검열위원회가 하는 헌법 심사. (제50편) |
 | vice-president of the State | 부행정수반 | 펜실베이니아 행정 평의회의 부의장. (제50편) |
 | septennial | 7년마다 돌아오는 | (제50편) |
+| ambition must counteract ambition | 야심에는 야심으로 맞서게 해야 한다 | 서로 맞서는 이익으로 권력 남용을 막는 원리. (제51편) |
+| auxiliary precautions | 보조적인 대비책 | 국민에게 기대는 통제 말고 따로 두는 안전장치. (제51편) |
+| absolute negative / qualified negative | 절대적 거부권 / 조건부 거부권 | 입법부가 다시 의결해도 뒤집을 수 없는 거부권. (제51편) |
+| compound republic | 복합 공화국 | 권력이 연방과 주 정부로 나뉘고 다시 부서로 나뉘는 공화국. (제51편) |
+| multiplicity of interests and sects | 여럿인 이익과 종파 | 소수의 권리를 지키는 안전장치. (제51편) |
+| extended republic / practicable sphere | 넓은 공화국 / 현실적인 범위 | (제51편) |
