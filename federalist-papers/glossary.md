@@ -297,3 +297,7 @@
 | compound republic | 복합 공화국 | 권력이 연방과 주 정부로 나뉘고 다시 부서로 나뉘는 공화국. (제51편) |
 | multiplicity of interests and sects | 여럿인 이익과 종파 | 소수의 권리를 지키는 안전장치. (제51편) |
 | extended republic / practicable sphere | 넓은 공화국 / 현실적인 범위 | (제51편) |
+| proverbial saying ("where annual elections end, tyranny begins") | 속담 ("해마다 하는 선거가 끝나는 곳에서 폭정이 시작된다") | (제53편) |
+| a Constitution vs. a law | 헌법(국민이 세워 정부가 바꿀 수 없음) / 법(정부가 세워 정부가 바꿀 수 있음) | (제53편) |
+| returns (of an election) | 당선 보고서 | 선거 결과를 공식으로 알리는 서류. (제53편) |
+| spurious / irregular member | 부정하게 당선된 의원 | (제53편) |
