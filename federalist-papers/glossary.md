@@ -301,3 +301,8 @@
 | a Constitution vs. a law | 헌법(국민이 세워 정부가 바꿀 수 없음) / 법(정부가 세워 정부가 바꿀 수 있음) | (제53편) |
 | returns (of an election) | 당선 보고서 | 선거 결과를 공식으로 알리는 서류. (제53편) |
 | spurious / irregular member | 부정하게 당선된 의원 | (제53편) |
+| apportionment of members / ratio of representation | 의원 수의 배정 / 대표 몫 | 주마다 하원 의원을 몇 명 두는지 정하는 일. (제54편) |
+| three-fifths (slaves as persons and property) | 사람에서 5분의 2를 뺀 존재 / 사람과 재산이 섞인 성격 | 노예를 대표·세금 계산에 5분의 3으로 세는 타협. (제54편) |
+| census | 인구 조사 | (제54편) |
+| right of suffrage / qualifications | 투표권 / 투표 자격 | (제54편) |
+| United Netherlands | 네덜란드 연합 공화국 | (제54편) |
