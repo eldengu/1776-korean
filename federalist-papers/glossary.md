@@ -306,3 +306,9 @@
 | census | 인구 조사 | (제54편) |
 | right of suffrage / qualifications | 투표권 / 투표 자격 | (제54편) |
 | United Netherlands | 네덜란드 연합 공화국 | (제54편) |
+| depositary (of the public interests) | 보관자 | 공익을 맡아 지키는 사람들. (제55편) |
+| arithmetical principles (in politics) | 산수의 원리 | 정치 계산을 단순한 숫자 비례로 하는 것. (제55편) |
+| mob | 군중 | 이성 없이 감정에 휩쓸리는 모임. (제55편) |
+| biennial elections | 2년마다 하는 선거 | (제55편) |
+| emoluments of office | 직책에 따른 보수 | (제55편) |
+| dispensation of appointments | 관직을 나누어 주는 일 | (제55편) |
