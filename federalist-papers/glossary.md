@@ -312,3 +312,6 @@
 | biennial elections | 2년마다 하는 선거 | (제55편) |
 | emoluments of office | 직책에 따른 보수 | (제55편) |
 | dispensation of appointments | 관직을 나누어 주는 일 | (제55편) |
+| local knowledge / local information | 지역 사정에 대한 지식 / 지역 정보 | 의원이 선거구에 대해 아는 것. (제56편) |
+| militia | 민병대 | (제56편) |
+| internal collections (taxes) | 주 안에서 걷는 세금 | (제56편) |
