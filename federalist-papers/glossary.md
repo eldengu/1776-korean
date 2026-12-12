@@ -315,3 +315,8 @@
 | local knowledge / local information | 지역 사정에 대한 지식 / 지역 정보 | 의원이 선거구에 대해 아는 것. (제56편) |
 | militia | 민병대 | (제56편) |
 | internal collections (taxes) | 주 안에서 걷는 세금 | (제56편) |
+| oligarchy | 과두정 | 소수가 다스리는 정치. (제57편) |
+| elective mode (of obtaining rulers) | 통치자를 선거로 얻는 방식 | 공화 정부의 특징. (제57편) |
+| executive council (Pennsylvania) | 행정 평의회 | 펜실베이니아의 행정 기구. 평의원은 카운티마다 한 명씩 선출. (제57편) |
+| freehold estate | 자유 보유 부동산 | 영국의 투표 자격 기준이 된 부동산. (제57편) |
+| sympathy of sentiments / communion of interests | 감정의 공감 / 이해의 일치 | 통치자와 국민을 잇는 끈. (제57편) |
