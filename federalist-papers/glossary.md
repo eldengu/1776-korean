@@ -320,3 +320,9 @@
 | executive council (Pennsylvania) | 행정 평의회 | 펜실베이니아의 행정 기구. 평의원은 카운티마다 한 명씩 선출. (제57편) |
 | freehold estate | 자유 보유 부동산 | 영국의 투표 자격 기준이 된 부동산. (제57편) |
 | sympathy of sentiments / communion of interests | 감정의 공감 / 이해의 일치 | 통치자와 국민을 잇는 끈. (제57편) |
+| quorum | 정족수 | 회의를 열고 결정하는 데 필요한 최소 출석 인원. (제58편) |
+| apportionment / reapportionment | 의석 배정 / 의석 재배정 | 인구에 맞춰 주마다 의원 수를 나누는 일. (제58편) |
+| census | 인구 조사 | 10년마다 주민 수를 다시 셈. (제58편) |
+| money bills / supplies | 돈 법안 / 정부 운영 자금 | 하원이 먼저 내는 세금·예산 법안. "hold the purse"는 "돈주머니를 쥐고 있다". (제58편) |
+| secessions (of legislators) | 회의장을 박차고 나감 | 소수 의원이 퇴장해 정족수를 깨는 행동. 주의 연방 '탈퇴'와 구별. (제58편) |
+| oligarchic | 과두적 | 소수가 다스리는. (제57~58편) |

@@ -67,5 +67,6 @@
 | [제55편](55.md) | 하원 의원의 총수 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 | [제56편](56.md) | 하원 의원의 수와 지역 사정에 대한 지식 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 | [제57편](57.md) | 소수를 높이고 다수를 희생시킨다는 비난 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
+| [제58편](58.md) | 인구가 늘어도 의원 수는 늘지 않으리라는 비난 | 제임스 매디슨 | Claude Sonnet + [im-not-ai](https://github.com/epoko77-ai/im-not-ai) 윤문 |
 
 하루에 한 편씩 새 번역을 더해 갑니다.
