@@ -326,3 +326,9 @@
 | money bills / supplies | 돈 법안 / 정부 운영 자금 | 하원이 먼저 내는 세금·예산 법안. "hold the purse"는 "돈주머니를 쥐고 있다". (제58편) |
 | secessions (of legislators) | 회의장을 박차고 나감 | 소수 의원이 퇴장해 정족수를 깨는 행동. 주의 연방 '탈퇴'와 구별. (제58편) |
 | oligarchic | 과두적 | 소수가 다스리는. (제57~58편) |
+| times, places, and manner (of elections) | 시기, 장소, 방식 | 선거를 치르는 조건. (제59편) |
+| every government ought to contain in itself the means of its own preservation | 모든 정부는 스스로를 지킬 수단을 자기 안에 갖추어야 한다 | 선거 규제 권한 변호의 핵심 원칙. (제59편) |
+| national legislature / general government | 전국 입법부 / 연방 정부 | (제59편) |
+| rotation (of senators) | 교체 | 상원 의원 3분의 1이 2년마다 바뀌는 제도. (제59편) |
+| distempered jealousy | 병든 질투심 | (제59편) |
+| the federal principle | 연방 원칙 | 주들이 정치 단위로 전국 정부 구성에 참여한다는 원칙. (제59편) |
