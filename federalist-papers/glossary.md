@@ -332,3 +332,6 @@
 | rotation (of senators) | 교체 | 상원 의원 3분의 1이 2년마다 바뀌는 제도. (제59편) |
 | distempered jealousy | 병든 질투심 | (제59편) |
 | the federal principle | 연방 원칙 | 주들이 정치 단위로 전국 정부 구성에 참여한다는 원칙. (제59편) |
+| the wealthy and the well-born | 부유하고 좋은 집안에서 태어난 사람들 | 헌법 반대자들이 쓰던 표현. (제60편) |
+| landed interest / mercantile (moneyed) interest | 지주 계층 / 상인 계층 (금융 계층) | (제60편) |
+| qualifications of electors and elected | 선거인과 피선거인의 자격 | 헌법에 정해져 입법부가 바꿀 수 없음. (제60편) |
