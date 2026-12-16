@@ -335,3 +335,6 @@
 | the wealthy and the well-born | 부유하고 좋은 집안에서 태어난 사람들 | 헌법 반대자들이 쓰던 표현. (제60편) |
 | landed interest / mercantile (moneyed) interest | 지주 계층 / 상인 계층 (금융 계층) | (제60편) |
 | qualifications of electors and elected | 선거인과 피선거인의 자격 | 헌법에 정해져 입법부가 바꿀 수 없음. (제60편) |
+| uniformity in the time of elections | 선거 시기의 통일 | 연방 하원 의원 선거를 전국에서 같은 때에 치르는 것. (제61편) |
+| total dissolution or renovation (of the body) | 한꺼번에 해산되거나 새로 구성됨 | 의원단이 일시에 전부 바뀜. 조금씩 바뀌면 나쁜 기풍이 새 의원에게 번진다. (제61편) |
+| county | 카운티 | 주 안의 행정 구역. (제61편) |
