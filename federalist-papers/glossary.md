@@ -338,3 +338,9 @@
 | uniformity in the time of elections | 선거 시기의 통일 | 연방 하원 의원 선거를 전국에서 같은 때에 치르는 것. (제61편) |
 | total dissolution or renovation (of the body) | 한꺼번에 해산되거나 새로 구성됨 | 의원단이 일시에 전부 바뀜. 조금씩 바뀌면 나쁜 기풍이 새 의원에게 번진다. (제61편) |
 | county | 카운티 | 주 안의 행정 구역. (제61편) |
+| qualifications of senators | 상원 의원의 자격 | 30세 이상, 시민 9년 이상. (제62편) |
+| adopted citizens | 귀화한 시민 | 외국에서 태어나 시민이 된 사람. (제62편) |
+| compound republic | 복합 공화국 | 전국적 성격과 연합적 성격을 함께 가진 공화국. (제62편) |
+| proportional / equal representation | 비례 대표 / 동등 대표 | 인구에 비례한 대표와 주마다 같은 수의 대표. (제62편) |
+| residuary sovereignty | 남은 주권 | 주에 남아 있는 주권의 몫. (제62편) |
+| mutability in the public councils | 공적인 논의가 자주 바뀜 | 의원 교체로 정책이 오락가락하는 일. (제62편) |
