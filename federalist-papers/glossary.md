@@ -344,3 +344,6 @@
 | proportional / equal representation | 비례 대표 / 동등 대표 | 인구에 비례한 대표와 주마다 같은 수의 대표. (제62편) |
 | residuary sovereignty | 남은 주권 | 주에 남아 있는 주권의 몫. (제62편) |
 | mutability in the public councils | 공적인 논의가 자주 바뀜 | 의원 교체로 정책이 오락가락하는 일. (제62편) |
+| sense of national character | 나라의 체면에 대한 의식 | 외국과 세상의 평판에 민감한 마음. (제63편) |
+| responsibility (of government to the people) | 책임 | 임기가 너무 짧으면 장기 정책의 결과에 책임을 물을 수 없다. (제63편) |
+| Ephori / Tribunes / Cosmi | 에포로이 / 호민관 / 코스모이 | 스파르타, 로마, 크레타의 민중 대표 관직. (제63편) |
