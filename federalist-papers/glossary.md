@@ -347,3 +347,8 @@
 | sense of national character | 나라의 체면에 대한 의식 | 외국과 세상의 평판에 민감한 마음. (제63편) |
 | responsibility (of government to the people) | 책임 | 임기가 너무 짧으면 장기 정책의 결과에 책임을 물을 수 없다. (제63편) |
 | Ephori / Tribunes / Cosmi | 에포로이 / 호민관 / 코스모이 | 스파르타, 로마, 크레타의 민중 대표 관직. (제63편) |
+| impeachment / court for the trial of impeachments | 탄핵 / 탄핵 재판소 | 하원이 고발하고 상원이 재판. (제65편) |
+| political (offenses) | 정치적 (범죄) | 사회 자체에 직접 해악을 끼치는 공직자의 잘못. (제65편) |
+| national inquest | 나라 차원의 조사 | 탄핵 제도의 참뜻. (제65편) |
+| special verdict | 특별 평결 | 사실만 확인하고 법 적용은 재판관에 넘기는 배심 평결. (제65편) |
+| House of Commons / House of Lords | 하원 / 귀족원 | 영국 의회. 미국 상원과 혼동 피함. (제65편) |
