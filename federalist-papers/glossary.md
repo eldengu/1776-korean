@@ -352,3 +352,6 @@
 | national inquest | 나라 차원의 조사 | 탄핵 제도의 참뜻. (제65편) |
 | special verdict | 특별 평결 | 사실만 확인하고 법 적용은 재판관에 넘기는 배심 평결. (제65편) |
 | House of Commons / House of Lords | 하원 / 귀족원 | 영국 의회. 미국 상원과 혼동 피함. (제65편) |
+| separation of the departments of power | 권력 부서의 분립 | 부분적 섞임과 양립. (제66편) |
+| chancellor (New York) | 형평법원장 | 뉴욕 주 형평법원의 수장. (제66편) |
+| nominate / appoint | 지명 / 임명 | 대통령이 지명, 상원 조언과 동의로 임명. (제66편) |
