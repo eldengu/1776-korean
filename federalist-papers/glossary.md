@@ -355,3 +355,7 @@
 | separation of the departments of power | 권력 부서의 분립 | 부분적 섞임과 양립. (제66편) |
 | chancellor (New York) | 형평법원장 | 뉴욕 주 형평법원의 수장. (제66편) |
 | nominate / appoint | 지명 / 임명 | 대통령이 지명, 상원 조언과 동의로 임명. (제66편) |
+| executive department / the President | 행정부 / 대통령 | 새 헌법의 행정부는 한 사람에게 맡겨짐. (제67편) |
+| casual vacancies / recess of the Senate | 우연한 빈자리 / 상원이 쉬는 동안(휴회) | 임기 중 사퇴 등으로 생긴 빈 자리. (제67편) |
+| advice and consent | 조언과 동의 | 대통령 임명에 대한 상원의 관여. (제67편) |
+| commission (expiring at end of next session) | 임명장 | (제67편) |
