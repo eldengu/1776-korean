@@ -359,3 +359,8 @@
 | casual vacancies / recess of the Senate | 우연한 빈자리 / 상원이 쉬는 동안(휴회) | 임기 중 사퇴 등으로 생긴 빈 자리. (제67편) |
 | advice and consent | 조언과 동의 | 대통령 임명에 대한 상원의 관여. (제67편) |
 | commission (expiring at end of next session) | 임명장 | (제67편) |
+| electors / electoral body | 선거인 / 선거인단 | 대통령을 뽑으려고 각 주 국민이 뽑는 사람들. (제68편) |
+| Vice-President | 부통령 | 상원 의장을 맡고 가부동수일 때만 투표. (제68편) |
+| casting vote | 결정 투표권 | 가부동수일 때 던지는 표. (제68편) |
+| cabal, intrigue, and corruption | 음모와 술수와 부패 | 공화 정부의 가장 치명적인 적. (제68편) |
+| Lieutenant-Governor | 부지사 | 뉴욕 주의 부지사. (제68편) |
