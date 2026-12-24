@@ -364,3 +364,11 @@
 | casting vote | 결정 투표권 | 가부동수일 때 던지는 표. (제68편) |
 | cabal, intrigue, and corruption | 음모와 술수와 부패 | 공화 정부의 가장 치명적인 적. (제68편) |
 | Lieutenant-Governor | 부지사 | 뉴욕 주의 부지사. (제68편) |
+| qualified negative (of the President) vs. absolute negative (of the king) | 조건부 거부권 / 절대적 거부권 | 대통령은 3분의 2로 뒤집힐 수 있고, 영국 왕은 뒤집을 수 없음. (제69편) |
+| commander-in-chief | 총사령관 | 대통령의 군 통수권. 전쟁 선포와 군대 편성은 입법부 몫. (제69편) |
+| reprieves and pardons | 집행 유예와 사면 | 탄핵 사건은 제외. (제69편) |
+| prorogue / dissolve (Parliament) | 정회시키다 / 해산하다 | 영국 군주의 권한. (제69편) |
+| council of revision (New York) | 재검토 위원회 | 주지사·형평법원장·판사들이 법안을 재검토하던 뉴욕의 기구. (제69편) |
+| fountain of honor | 명예의 샘 | 작위와 영예를 내리는 근원이라는 영국 왕의 별칭. (제69편) |
+| council of appointment (New York) | 임명 위원회 | 주지사와 상원 의원 네 명으로 이루어진 뉴욕의 임명 기구. (제69편) |
+| Grand Seignior / khan of Tartary / Man of the Seven Mountains | 대 술탄 / 타타르의 칸 / 일곱 산의 사람 | 전제 군주의 예. (제69편) |
