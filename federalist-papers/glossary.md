@@ -372,3 +372,8 @@
 | fountain of honor | 명예의 샘 | 작위와 영예를 내리는 근원이라는 영국 왕의 별칭. (제69편) |
 | council of appointment (New York) | 임명 위원회 | 주지사와 상원 의원 네 명으로 이루어진 뉴욕의 임명 기구. (제69편) |
 | Grand Seignior / khan of Tartary / Man of the Seven Mountains | 대 술탄 / 타타르의 칸 / 일곱 산의 사람 | 전제 군주의 예. (제69편) |
+| energy in the Executive | 행정부의 힘 | 한 사람에게 맡김·임기·지원책·권한이 구성 요소. (제70편) |
+| unity (of the Executive) | 한 사람에게 맡김 | 행정권을 한 사람이 맡는 성격. plurality는 "여러 사람이 맡음". (제70편) |
+| responsibility (to censure / to punishment) | 책임 (비난 / 처벌) | (제70편) |
+| executive council | 행정 위원회 | 행정 수반 곁에서 동의·자문하는 합의체. (제70편) |
+| Dictator / Consuls / Decemvirs | 독재관 / 집정관 / 십인관 | 로마의 관직. (제70편) |
