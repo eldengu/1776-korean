@@ -377,3 +377,6 @@
 | responsibility (to censure / to punishment) | 책임 (비난 / 처벌) | (제70편) |
 | executive council | 행정 위원회 | 행정 수반 곁에서 동의·자문하는 합의체. (제70편) |
 | Dictator / Consuls / Decemvirs | 독재관 / 집정관 / 십인관 | 로마의 관직. (제70편) |
+| duration in office | 임기 | 행정부의 힘을 이루는 둘째 요소. (제71편) |
+| firmness (of the Executive) | 굳건함 | 행정 수반이 소신대로 권한을 쓰는 용기. (제71편) |
+| popular assembly | 민중 의회 | (제71편) |
