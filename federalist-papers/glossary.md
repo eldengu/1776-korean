@@ -380,3 +380,7 @@
 | duration in office | 임기 | 행정부의 힘을 이루는 둘째 요소. (제71편) |
 | firmness (of the Executive) | 굳건함 | 행정 수반이 소신대로 권한을 쓰는 용기. (제71편) |
 | popular assembly | 민중 의회 | (제71편) |
+| re-eligibility | 연임 가능성 | 임기를 마친 사람을 다시 뽑을 수 있는 것. (제72편) |
+| exclusion (from office) | 배제 | 일정 기간 또는 영구히 다시 뽑지 못하게 하는 것. (제72편) |
+| administration (of government) | 행정 | 행정부의 구체적 업무. 넓은 뜻은 국가의 모든 활동. (제72편) |
+| self-denying ordinance | 자기 부정의 규정 | (제72편) |
