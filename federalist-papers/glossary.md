@@ -384,3 +384,6 @@
 | exclusion (from office) | 배제 | 일정 기간 또는 영구히 다시 뽑지 못하게 하는 것. (제72편) |
 | administration (of government) | 행정 | 행정부의 구체적 업무. 넓은 뜻은 국가의 모든 활동. (제72편) |
 | self-denying ordinance | 자기 부정의 규정 | (제72편) |
+| compensation (of the President) | 보수 | 대통령 임기 중 늘리거나 줄일 수 없는 봉급. (제73편) |
+| qualified negative (veto) | 조건부 거부권 | 양원 각 3분의 2로 뒤집을 수 있는 거부권. (제73편) |
+| revisionary capacity | 재심의 기능 | 판사가 법안을 다시 심사하는 역할. (제73편) |
