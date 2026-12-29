@@ -387,3 +387,6 @@
 | compensation (of the President) | 보수 | 대통령 임기 중 늘리거나 줄일 수 없는 봉급. (제73편) |
 | qualified negative (veto) | 조건부 거부권 | 양원 각 3분의 2로 뒤집을 수 있는 거부권. (제73편) |
 | revisionary capacity | 재심의 기능 | 판사가 법안을 다시 심사하는 역할. (제73편) |
+| reprieves and pardons (power of pardoning) | 집행 유예와 사면 (사면권) | 탄핵 사건은 제외. 반역죄 사면의 입법부 동의 문제가 논점. (제74편) |
+| treason | 반역죄 | 사회의 존립 자체를 겨눈 범죄. (제74편) |
+| commander-in-chief of the militia | 민병대 총사령관 | 연방 업무에 실제로 소집되었을 때만. (제74편) |
