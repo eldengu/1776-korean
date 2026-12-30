@@ -390,3 +390,6 @@
 | reprieves and pardons (power of pardoning) | 집행 유예와 사면 (사면권) | 탄핵 사건은 제외. 반역죄 사면의 입법부 동의 문제가 논점. (제74편) |
 | treason | 반역죄 | 사회의 존립 자체를 겨눈 범죄. (제74편) |
 | commander-in-chief of the militia | 민병대 총사령관 | 연방 업무에 실제로 소집되었을 때만. (제74편) |
+| treaty-making power | 조약 체결권 | 입법도 행정도 아닌 주권자 사이의 계약을 맺는 권한. 대통령이 상원의 조언과 동의를 얻어 행사. (제75편) |
+| intermixture of powers | 권력의 뒤섞임 | 권력 부서의 분립을 근거로 한 반대 주장. (제75편) |
+| two thirds of the members present vs. of all members | 출석한 의원의 3분의 2 / 전체 의원의 3분의 2 | 전체 기준이면 결석 때문에 사실상 만장일치가 필요해짐. (제75편) |
