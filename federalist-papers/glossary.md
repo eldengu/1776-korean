@@ -393,3 +393,8 @@
 | treaty-making power | 조약 체결권 | 입법도 행정도 아닌 주권자 사이의 계약을 맺는 권한. 대통령이 상원의 조언과 동의를 얻어 행사. (제75편) |
 | intermixture of powers | 권력의 뒤섞임 | 권력 부서의 분립을 근거로 한 반대 주장. (제75편) |
 | two thirds of the members present vs. of all members | 출석한 의원의 3분의 2 / 전체 의원의 3분의 2 | 전체 기준이면 결석 때문에 사실상 만장일치가 필요해짐. (제75편) |
+| appointing power | 임명 권한 | 대통령이 지명하고 상원의 조언과 동의로 임명. nominate=지명, appoint=임명은 제66편 용어. (제76편) |
+| cabal and intrigue | 음모와 패거리 짓기 | 합의체가 관직을 나눌 때 끼는 파벌 활동. (제76편) |
+| favoritism | 편애 | 상원의 동의가 막아 주는 대통령의 폐단. (제76편) |
+| chief magistrate / elective magistrate | 행정 수반 / 선출직 행정관 | (제76편) |
+| inferior officers | 하급 관리 | 의회가 법으로 대통령 혼자·법원·부서장에게 임명을 맡길 수 있음. (제76편) |
