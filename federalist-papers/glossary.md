@@ -398,3 +398,5 @@
 | favoritism | 편애 | 상원의 동의가 막아 주는 대통령의 폐단. (제76편) |
 | chief magistrate / elective magistrate | 행정 수반 / 선출직 행정관 | (제76편) |
 | inferior officers | 하급 관리 | 의회가 법으로 대통령 혼자·법원·부서장에게 임명을 맡길 수 있음. (제76편) |
+| council of appointment | 임명 위원회 | 뉴욕 주 헌법이 정한, 주지사 등 3~5명의 비공개 임명 기관. (제77편) |
+| stability of the administration | 행정의 안정 | 상원의 동의가 관리 교체를 막아 주는 효과. (제77편) |
